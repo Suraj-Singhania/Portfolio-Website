@@ -107,7 +107,7 @@ const Navbar = () => {
           <div className="flex">
             <a href="/">
               <img
-                src="./public/photo.png"
+                src="/photo.png"
                 alt="Suraj Logo"
                 className="w-8 md:w-9 mx-1 sm:mx-2"
               />
