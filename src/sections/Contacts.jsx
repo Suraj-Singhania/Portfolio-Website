@@ -71,7 +71,7 @@ const Contacts = () => {
         refresh
       />
       {showAlert && <Alert type={alertType} text={alertMessage} />}
-      <div className="flex flex-col items-center justify-center max-w-md mx-auto border border-white/10 rounded-2xl bg-primary p-2 sm:p-5">
+      <div className="flex flex-col items-center justify-center ml-7 w-[85%] md:max-w-sm md:mx-auto border border-white/10 rounded-2xl bg-primary p-2 sm:p-5">
         <div className="flex flex-col item-start w-full gap-5 mb-10">
           <h2 className="text-heading text-center">Let's Talk</h2>
           <p className="font-normal text-neutral-400">
