@@ -13,7 +13,7 @@ const Hero = () => {
     ? { position: [-0.5, -1, 2.5] }
     : { position: [0.5, -1.5, 5] };
   const modelProps = isMobile
-    ? { scale: 1.07, position: [0, -0.37, 0.1] }
+    ? { scale: 1.04, position: [0, -0.37, 0.1] }
     : { scale: 1.85, position: [0.7, -0.2, 0.1] };
   return (
     <section className="flex items-start justify-center md:items-start md:justify-start min-h-screen overflow-hidden">
