@@ -12,7 +12,7 @@ const About = () => {
         {/* Grid 1 */}
         <div className="flex items-end grid-default-color grid-1">
           <img
-            src="./public/assets/coding-pov.png"
+            src="/assets/coding-pov.png"
             className="absolute scale-[1.75] -right-20 -top-4 
             md:scale-[3] md:left-50 md:inset-y-10 lg:scale-[2.5]"
           />
