@@ -125,8 +125,8 @@ const Navbar = () => {
             <img
               src={
                 isOpen
-                  ? "./public/assets/close.svg"
-                  : "./public/assets/menu.svg"
+                  ? "/assets/close.svg"
+                  : "/assets/menu.svg"
               }
               className="w-7"
               alt="toggle"
