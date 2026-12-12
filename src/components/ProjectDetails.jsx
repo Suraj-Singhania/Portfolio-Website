@@ -26,11 +26,11 @@ const ProjectDetails = ({
         <div className="p-4">
           <h5 className="headtext font-bold">{title}</h5>
           <p className="mb-3 font-normal text-neutral-400">{description}</p>
-          {subDescription.map((subDes) => (
-            <ul className="mb-3 font-normal text-neutral-400 list-disc list-inside">
-              <li>{subDes}</li>
-            </ul>
-          ))}
+          <ul className="mb-3 font-normal text-neutral-400 list-disc list-inside">
+            {subDescription.map((subDes, index) => (
+              <li key={index}>{subDes}</li>
+            ))}
+          </ul>
           <div className="flex items-center justify-between mt-4">
             <div className="flex gap-3">
               {tags.map((tag) => (
@@ -45,7 +45,7 @@ const ProjectDetails = ({
             <a
               href={href}
               target="_blank"
-              rel="noopener noreferer"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-1 font-medium hover-animation"
             >
               View Project
